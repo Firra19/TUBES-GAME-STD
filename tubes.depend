@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1795650658 source:d:\tubes\functiontubes.cpp
+	"headerTubes.h"
+	<iostream>
+
+1795650728 d:\tubes\headertubes.h
+	<iostream>
+
+1795650627 source:d:\tubes\main.cpp
+	"headerTubes.h"
+
